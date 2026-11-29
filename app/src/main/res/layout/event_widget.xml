@@ -1,0 +1,116 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Center the compact card in existing placements that still occupy two rows. -->
+    <LinearLayout
+        android:id="@android:id/background"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_vertical"
+        android:background="@drawable/widget_panel"
+        android:baselineAligned="false"
+        android:orientation="horizontal"
+        android:paddingHorizontal="8dp"
+        android:paddingVertical="4dp"
+        tools:ignore="UselessParent">
+
+        <Button
+            android:id="@+id/widget_a"
+            style="@style/WidgetControl"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:background="@drawable/widget_primary"
+            android:contentDescription="@string/widget_start"
+            android:text="@string/widget_a"
+            android:textColor="@color/on_accent"
+            android:textSize="22sp" />
+
+        <!-- Reserve space for the B/C gap before sharing the width between the three buttons. -->
+        <LinearLayout
+            android:layout_width="@dimen/widget_control_gap"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/widget_control_gap"
+            android:layout_weight="2"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:id="@+id/widget_header"
+                android:layout_width="match_parent"
+                android:layout_height="22dp"
+                android:layout_marginBottom="2dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/widget_status"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="4dp"
+                    android:contentDescription="@string/tracking"
+                    android:text="@string/widget_recording_indicator"
+                    android:textColor="@color/accent"
+                    android:textSize="11sp"
+                    android:visibility="gone" />
+
+                <TextView
+                    android:id="@+id/widget_type_name"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:ellipsize="end"
+                    android:gravity="center_vertical"
+                    android:maxLines="1"
+                    android:text="@string/default_type"
+                    android:textColor="@color/text_primary"
+                    android:textSize="13sp"
+                    android:textStyle="bold" />
+
+                <FrameLayout
+                    android:layout_width="64dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="4dp">
+
+                    <TextView
+                        android:id="@+id/widget_idle"
+                        style="@style/WidgetTimer"
+                        android:text="@string/idle_time"
+                        android:textColor="@color/text_primary" />
+
+                    <Chronometer
+                        android:id="@+id/widget_timer"
+                        style="@style/WidgetTimer"
+                        android:textColor="@color/accent"
+                        android:visibility="gone" />
+                </FrameLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/widget_b"
+                    style="@style/WidgetControl"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/widget_secondary"
+                    android:contentDescription="@string/widget_clear"
+                    android:text="@string/widget_b" />
+
+                <Button
+                    android:id="@+id/widget_c"
+                    style="@style/WidgetControl"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_marginStart="@dimen/widget_control_gap"
+                    android:background="@drawable/widget_secondary"
+                    android:contentDescription="@string/widget_type"
+                    android:text="@string/widget_c" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

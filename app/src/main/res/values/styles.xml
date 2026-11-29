@@ -1,0 +1,44 @@
+<resources>
+    <color name="background">#151720</color>
+    <color name="surface">#232532</color>
+    <color name="control">#333646</color>
+    <color name="text_primary">#F6F4FC</color>
+    <color name="text_secondary">#C0BED1</color>
+    <color name="accent">#C4B5FF</color>
+    <color name="on_accent">#211545</color>
+
+    <string name="app_name">Event Register</string>
+    <string name="widget_description">Start, save, clear and label timed events.</string>
+    <string name="ready">Ready</string>
+    <string name="tracking">Recording</string>
+    <string name="idle_time">00:00</string>
+    <string name="start">A · Start</string>
+    <string name="save_next">A · Save + next</string>
+    <string name="clear">B · Clear</string>
+    <string name="choose_type">C · Type</string>
+    <string name="widget_start">Start event</string>
+    <string name="widget_save">Save event and start next</string>
+    <string name="widget_clear">Discard current event</string>
+    <string name="widget_type">Choose event type</string>
+    <string name="default_type">General</string>
+    <string name="csv_folder">App-private CSV folder</string>
+    <string name="widget_a" translatable="false">A</string>
+    <string name="widget_b" translatable="false">B</string>
+    <string name="widget_c" translatable="false">C</string>
+    <string name="widget_recording_indicator" translatable="false">●</string>
+    <string name="storage_error">Couldn’t access the event log. Try again.</string>
+
+    <style name="AppTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:colorBackground">@color/background</item>
+        <item name="android:colorAccent">@color/accent</item>
+        <item name="android:statusBarColor">@color/background</item>
+        <item name="android:navigationBarColor">@color/background</item>
+    </style>
+
+    <style name="PickerTheme" parent="android:style/Theme.Material.Dialog.Alert">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:colorAccent">@color/accent</item>
+    </style>
+</resources>
